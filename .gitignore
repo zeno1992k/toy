@@ -1,0 +1,33 @@
+# Local instructions and work logs
+AGENTS.md
+ailog/
+logs/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+
+# Visual Studio, CMake and compiler output
+.vs/
+*.suo
+*.user
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+build/
+out/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.dll
+*.lib
+
+# JavaScript dependencies
+node_modules/
