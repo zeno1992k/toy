@@ -2,7 +2,7 @@
 AGENTS.md
 ailog/
 logs/
-/01-mini-browser/docs/
+docs/
 
 # Local credentials
 .env
