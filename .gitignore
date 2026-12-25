@@ -1,8 +1,6 @@
-# Local instructions and work logs
-AGENTS.md
-ailog/
-logs/
 docs/
+# Local instructions and work logs
+logs/
 
 # Local credentials
 .env
